@@ -1,0 +1,61 @@
+/* Hero Section */
+.hero-section {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(70, 63, 63, 0.6)),
+        url('hero.png.png');
+
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    color: white;
+
+    /* Rounded corners */
+    border-radius: 24px;
+    /* Adjust value as needed */
+    overflow: hidden;
+    /* Ensures the image respects border-radius */
+}
+
+/* Content */
+.hero-content {
+    max-width: 800px;
+    padding: 20px;
+
+
+}
+
+.hero-content h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+    color: rgb(234, 181, 181);
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+    line-height: 1.5;
+    color: rgb(207, 180, 180);
+}
+
+/* Button */
+.hero-btn {
+    background-color: #b47ebe;
+    color: white;
+    padding: 12px 30px;
+    font-size: 16px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #000000;
+    transform: scale(1.05);
+}
